@@ -24,10 +24,12 @@ the conversion.
 
 ## Requires the English translation
 
-This patch targets the **English-translated** Hebereke:
+This patch is an **addendum** to the English translation *U-four-ia: The Saga*
+([RHDN #1798](https://www.romhacking.net/translations/1798/), v1.0, 2013) by
+**RahanAkero** (script) and **BMF** (ROM hacking):
 
-1. Apply the **Hebereke English v1.0** translation patch (by *[translator — TBD]*)
-   to a clean `Hebereke (Japan)` ROM.
+1. Apply the *U-four-ia: The Saga* English translation patch to a clean
+   `Hebereke (Japan)` ROM (untranslated, CRC32 `2A137974`).
 2. Apply **this** patch, `Hebereke-MMC3-Mapper4-v1.0.bps`, to the result.
 
 Apply `.bps` patches with [Flips](https://github.com/Alcaro/Flips), beat, or any
@@ -47,7 +49,7 @@ to the wrong ROM is rejected cleanly rather than producing a corrupt file.
 ## Credits
 
 - **Mapper conversion (FME-7 → MMC3):** zoommix
-- **English translation:** *[credit the Hebereke English v1.0 author — TBD]*
+- **English translation** (*U-four-ia: The Saga*, [RHDN #1798](https://www.romhacking.net/translations/1798/)): RahanAkero (script) & BMF (ROM hacking)
 - **Original game:** Sunsoft
 - **MMC3 reference build:** *Ufouria: The Saga* (Europe), Sunsoft
 

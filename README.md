@@ -12,7 +12,7 @@ beat, or any BPS-compatible tool.
 
 | Hack | Platform | Summary | Download |
 |---|---|---|---|
-| [Hebereke — MMC3 (Mapper 4) Conversion](hebereke-mmc3/) | NES / Famicom | FME-7 (mapper 69) → MMC3 (mapper 4) hardware conversion of the English-translated Hebereke | [v1.0](https://github.com/zoommix/romhacks/releases/tag/hebereke-mmc3-v1.0) |
+| [Hebereke — MMC3 (Mapper 4) Conversion](hebereke-mmc3/) | NES / Famicom | FME-7 (mapper 69) → MMC3 (mapper 4) hardware conversion. Addendum to the *U-four-ia: The Saga* English translation ([RHDN #1798](https://www.romhacking.net/translations/1798/)) | [v1.0](https://github.com/zoommix/romhacks/releases/tag/hebereke-mmc3-v1.0) |
 
 ## Releases
 
